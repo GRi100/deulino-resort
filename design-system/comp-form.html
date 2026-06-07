@@ -1,0 +1,18 @@
+<!-- @dsCard group="Components" viewport="700x250" subtitle="Поля формы брони: инпут, селект, ошибка" name="Поля формы" -->
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;background:var(--bg-2);font-family:var(--font-body);color:var(--text);padding:26px}
+  .wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:560px}
+  .fl{display:flex;flex-direction:column;gap:7px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .fl input,.fl select{font-family:var(--font-body);font-size:16px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:var(--r-card);padding:13px 15px;outline:none}
+  .fl input.focus{border-color:var(--gold)}
+  .err{grid-column:1/-1;color:var(--danger);font-size:14px}
+</style></head><body>
+  <div class="wrap">
+    <label class="fl">Имя<input class="focus" value="Айк Арменович"></label>
+    <label class="fl">Телефон<input value="+7 910 613-72-60"></label>
+    <label class="fl">Домик<select><option>Лесовик</option></select></label>
+    <label class="fl">Дата заезда<input value="2026-06-12"></label>
+    <div class="err">Укажите имя и телефон — перезвоним за 15 минут.</div>
+  </div>
+</body></html>

@@ -1,0 +1,16 @@
+<!-- @dsCard group="Components" viewport="700x150" subtitle="Solid (золото) и ghost — основные действия" name="Кнопки" -->
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;background:var(--bg);font-family:var(--font-body);color:var(--text);padding:26px}
+  .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .btn{font-family:var(--font-body);font-weight:600;font-size:14.5px;letter-spacing:.02em;padding:15px 28px;border-radius:var(--r-tag);border:1px solid transparent;cursor:pointer}
+  .solid{background:var(--gold);color:#120d04;border-color:var(--gold)}
+  .ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line)}
+  .lnk{color:var(--gold);font-weight:600;font-size:14.5px;border-bottom:1px solid var(--gold);padding-bottom:2px}
+</style></head><body>
+  <div class="row">
+    <button class="btn solid">Забронировать домик</button>
+    <button class="btn ghost">Позвонить</button>
+    <a class="lnk">или позвонить →</a>
+  </div>
+</body></html>

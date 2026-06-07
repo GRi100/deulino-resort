@@ -1,0 +1,23 @@
+/* Деулино Resort — Typography
+   Дисплей: Oswald 700 (узкий «плакатный» гротеск, плотные заголовки).
+   Текст: Golos Text (чистый гротеск). */
+:root{
+  --font-display:'Oswald', system-ui, sans-serif;
+  --font-body:'Golos Text', system-ui, sans-serif;
+
+  --display-weight:700;
+  --display-kern:.005em;
+
+  /* Шкала (на десктопе; в проде используются clamp) */
+  --fs-hero:82px;   /* H1 hero */
+  --fs-h2:64px;     /* заголовки секций */
+  --fs-h3:25px;     /* названия карточек */
+  --fs-lead:20px;   /* лид-абзацы */
+  --fs-body:17px;   /* основной текст */
+  --fs-small:14.5px;/* подписи, кнопки */
+  --fs-kicker:12.5px;/* надзаголовки (капс, трекинг) */
+
+  --lh-tight:1.0;
+  --lh-body:1.6;
+  --kicker-track:.22em;
+}
